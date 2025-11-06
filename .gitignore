@@ -52,3 +52,6 @@ dist/
 # Logs
 *.log
 logs/
+server.pid
+api
+*.log
