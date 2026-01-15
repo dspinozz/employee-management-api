@@ -1,0 +1,100 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace file
+go.work
+
+# Dependency directories
+vendor/
+
+# Go test cache
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.a
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+server.pid
+api
+
+# Development/AI documentation files (exclude all development artifacts)
+*CLEANUP*.md
+*CURSOR*.md
+*DISK*.md
+*FILE*.md
+*FINAL*.md
+*GAP*.md
+*PRE*.md
+*QUICK_START*.md
+*RECOMMENDATION*.md
+*STATUS*.md
+*VERIFICATION*.md
+*TESTING_STRATEGY*.md
+*IMPLEMENTATION*.md
+*REVIEW*.md
+*DEPLOYMENT_CHECKLIST*.md
+*PORT_CHANGE*.md
+*GITIGNORE*.md
+*STABILITY*.md
+*COMPLETION*.md
+*COMPREHENSIVE*.md
+*CODE_REVIEW*.md
+*DOCKER*.md
+*FIXES*.md
+*ISSUES*.md
+*PROJECT_REVIEW*.md
+*RECREATION*.md
+*PORTFOLIO_READY*.md
+*SETUP_INSTRUCTIONS*.md
+*TESTING_RESULTS*.md
+*MANUAL_TESTING_GUIDE*.md
+*MANUAL_TESTING_INSTRUCTIONS*.md
+*MANUAL_TESTING_NOW*.md
+*ALL_FIXES*.md
+*COMPLETE_FILE*.md
+
+# Backup files
+*.bak
+*.bak2
+
+# Keep essential documentation
+!README.md
+!MANUAL_TESTING.md
